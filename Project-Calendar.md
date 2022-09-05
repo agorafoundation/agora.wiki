@@ -1,4 +1,4 @@
-Project schedule for all Agora team members:
+Project schedule for all Agora team members: <br />
 Week # | Deliverable 
  1     | Resume
  2     | Code installation / Product View - Planning Week

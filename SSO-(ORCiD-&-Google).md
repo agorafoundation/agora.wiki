@@ -156,4 +156,4 @@ An important aspect of ORCiD is that it only lets you make your email public if 
 Because of the security measures put in place by ORCiD you cannot work on development locally without getting access from Prof. Gormanly. This is because of the redirect URI talked about above. This redirect needs to be manually entered on ORCiD. You also need access to the ORCID client IDs that Prof. Gormanly has access to.
 
 ### Demo
-Here is a quick video demonstration how the user experience would be and showing the accounts being created in the database [Video](https://youtu.be/B66aKbbQbsg).
+Here is a quick video demonstration how the user experience would be and showing the accounts being created in the database [Demo 1](https://youtu.be/5AxFrE4ODVI?si=zNEITzTRv0rqlbmK) & [Demo 2](https://youtu.be/B66aKbbQbsg).

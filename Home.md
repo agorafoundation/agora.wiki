@@ -2,7 +2,7 @@
 
 ## Documentation Links
 [API Documentation](https://freeagora.org/api-docs/) <br />
-[Design Documents](Design-Document-Links)
+[Design Documents](Design-Document-Links) <br />
 [SSO](SSO-(ORCiD-&-Google))
 
 ##Current Major Development Projects

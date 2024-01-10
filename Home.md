@@ -1,6 +1,6 @@
 Welcome to the agora wiki! 
 
-[API Documentation](APIDocumentaion) <br />
+[API Documentation](https://freeagora.org/api-docs/) <br />
 [Design Documents](Design-Document-Links)
 
 Current Major Development Projects

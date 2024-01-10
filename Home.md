@@ -1,4 +1,4 @@
-# Welcome to the agora wiki! 
+# Agora Wiki
 
 ## Documentation Links
 [API Documentation](https://freeagora.org/api-docs/) <br />
